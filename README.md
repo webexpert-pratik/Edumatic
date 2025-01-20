@@ -48,7 +48,7 @@ Edumatic is a comprehensive School Management Software designed to streamline ad
 ### Prerequisites
 Ensure you have the following installed on your system:
 - [Node.js](https://nodejs.org/)
-- npm or yarn
+- npm
 - [Git](https://git-scm.com/)
 - A code editor like [VSCode](https://code.visualstudio.com/)
 
