@@ -55,7 +55,7 @@ Ensure you have the following installed on your system:
 ### Steps to Install
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-repo/edumatic.git
+   git clone https://github.com/webexpert-pratik/Edumatic.git
    ```
 
 2. Navigate to the project directory:
